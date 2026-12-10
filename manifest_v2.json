@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.wgb.hsf.jaygjj.applesnake",
+    "restype": "quick_app",
+    "name": "贪吃的苹果蛇",
+    "description": "核心玩法：你控制一条蛇在格子地图里爬行，吃掉苹果让身体变长，同时要避开尖刺、岩石等障碍，最终到达终点过关。它和普通贪吃蛇最大的不同在于重力——蛇每移动一步，身体都会往下掉落，如果脚下悬空或掉出边界就判失败。所以你得像玩俄罗斯方块一样，利用地形（岩石、平台）把身体卡住，规划好每一步的落点。\n\n关卡：共 10 关，地图逐关变复杂，障碍和苹果的布局都不一样。吃苹果增长、重力下沉、不能 180° 掉头\n交流群:975091865,只适配9pro,10pro有奇怪的问题",
+    "preview": [
+      "media/xiaomi_band_pro-2026-12-10-23-40-22.png",
+      "media/xiaomi_band_pro-2026-12-10-23-40-31.png",
+      "media/xiaomi_band_pro-2026-12-10-23-40-39.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/页面 1 (1).png",
+    "author": [
+      {
+        "name": "bandbbs_1268268",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.wgb.hsf.jaygjj.applesnake.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
