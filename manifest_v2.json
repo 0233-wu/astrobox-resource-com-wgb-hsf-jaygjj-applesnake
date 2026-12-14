@@ -18,12 +18,24 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "实机视频",
+      "url": "https://bili2233.cn/KuAjjK6",
+      "icon": "video-camera"
+    }
+  ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.wgb.hsf.jaygjj.applesnake.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.wgb.hsf.jaygjj.applesnake.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
     }
   },
   "ext": {}
