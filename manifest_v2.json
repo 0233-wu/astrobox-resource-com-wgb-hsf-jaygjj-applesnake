@@ -3,11 +3,12 @@
     "id": "com.wgb.hsf.jaygjj.applesnake",
     "restype": "quick_app",
     "name": "贪吃的苹果蛇",
-    "description": "1.说在前面:本游戏游戏界面需要横屏操作!!!!!!!!!!!!!!!!!!!!!!\n2.核心玩法：你控制一条蛇在格子地图里爬行，吃掉苹果让身体变长，同时要避开尖刺、岩石等障碍，最终到达终点过关。它和普通贪吃蛇最大的不同在于重力——蛇每移动一步，身体都会往下掉落，如果脚下悬空或掉出边界就判失败。所以你得像玩俄罗斯方块一样，利用地形（岩石、平台）把身体卡住，规划好每一步的落点。\n3.关卡：共 10 关，地图逐关变复杂，障碍和苹果的布局都不一样。吃苹果增长、重力下沉、不能 180° 掉头\n4.交流群:975091865,只适配9pro.米环10pro有奇怪的问题,源码将会公布在交流群,愿意适配的可以加入",
+    "description": "1.非常非常非常感谢@meowl对其余设备的适配和ui重构\n2.非常非常非常感谢咸鱼社成员@w古办对本游戏提供的灵感\n3.核心玩法：你控制一条蛇在格子地图里爬行，吃掉苹果让身体变长，同时要避开尖刺、岩石等障碍，最终到达终点过关。它和普通贪吃蛇最大的不同在于重力——蛇每移动一步，身体都会往下掉落，如果脚下悬空或掉出边界就判失败。所以你得像玩俄罗斯方块一样，利用地形（岩石、平台）把身体卡住，规划好每一步的落点。\n4.关卡：共 10 关，地图逐关变复杂，障碍和苹果的布局都不一样。吃苹果增长、重力下沉、不能 180° 掉头\n5.交流群:975091865,只适配9pro.米环10pro有奇怪的问题,源码将会公布在交流群,愿意适配的可以加入",
     "preview": [
       "media/xiaomi_band_pro-2026-12-10-23-40-22.png",
-      "media/xiaomi_band_pro-2026-12-10-23-40-31.png",
-      "media/xiaomi_band_pro-2026-12-10-23-40-39.png"
+      "media/xiaomi_band_10-2026-12-19-16-46-03.png",
+      "media/xiaomi_band_10-2026-12-19-16-47-48.png",
+      "media/xiaomi_band_10-2026-12-19-16-47-37.png"
     ],
     "icon": "media/logo.png",
     "cover": "media/页面 1 (1).png",
@@ -23,14 +24,158 @@
       "title": "实机视频",
       "url": "https://bili2233.cn/KuAjjK6",
       "icon": "video-camera"
+    },
+    {
+      "title": "无偿赞助我们的开发工作",
+      "url": "https://ifdian.net/item/fdf2d858fb8511f1937c52540083324c",
+      "icon": "globe"
     }
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.wgb.hsf.jaygjj.applesnake.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
       "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
+        {
+          "version": "1.0.1",
+          "content": "1.美化主页\n2.新增关卡"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0",
+      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
+      "versionCode": 29,
+      "updatelogs": [
+        {
+          "version": "1.0(重构)",
+          "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
+        },
         {
           "version": "1.0.1",
           "content": "1.美化主页\n2.新增关卡"
