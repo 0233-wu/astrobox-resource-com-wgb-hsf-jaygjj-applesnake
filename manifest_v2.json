@@ -33,9 +33,9 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band9pro-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band9pro-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -48,9 +48,9 @@
       ]
     },
     "xmrw5": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-redmi-watch5-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-redmi-watch5-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -63,9 +63,9 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-redmi-watch5-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-redmi-watch5-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -78,9 +78,9 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-redmi-watch6-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-redmi-watch6-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -93,9 +93,9 @@
       ]
     },
     "xmb10": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band10-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -108,9 +108,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band10-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -123,9 +123,9 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band10pro-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band10pro-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -138,9 +138,9 @@
       ]
     },
     "xmb11": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band10-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -153,9 +153,9 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band10-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
@@ -168,9 +168,9 @@
       ]
     },
     "xmb9": {
-      "version": "1.0",
-      "file_name": "downloads/applesnake-band9-1.0-original-levels.rpk",
-      "versionCode": 29,
+      "version": "1.0.1",
+      "file_name": "downloads/applesnake-band9-1.0.1-release.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0(重构)",
