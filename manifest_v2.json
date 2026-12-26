@@ -33,10 +33,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band9pro-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band9pro-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -48,10 +52,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-redmi-watch5-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-redmi-watch5-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -63,10 +71,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-redmi-watch5-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-redmi-watch5-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -78,10 +90,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-redmi-watch6-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-redmi-watch5-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -93,10 +109,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band10-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -108,10 +128,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band10-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -123,10 +147,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band10pro-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band10pro-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -138,10 +166,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band10-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -153,10 +185,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band10-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band10-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
@@ -168,10 +204,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.0.1",
-      "file_name": "downloads/applesnake-band9-1.0.1-release.rpk",
-      "versionCode": 30,
+      "version": "1.0.2",
+      "file_name": "downloads/applesnake-band9-1.0.2-release.rpk",
+      "versionCode": 31,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.尝试修复窄屏吃苹果bug(至少模拟器上没问题了,你们没一个加群提供视频的😡)\n2.修改右上角按钮逻辑,改为点击一次自动重开\n3.放大部分按钮,提升用户体验"
+        },
         {
           "version": "1.0(重构)",
           "content": "1.@meowl适配了一堆设备\n2.@meowl更换了全部ui(热知识:玩法也重构了!)\n3.meowl牛逼!!!!!!!!"
